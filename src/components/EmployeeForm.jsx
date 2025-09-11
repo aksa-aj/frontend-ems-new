@@ -142,7 +142,9 @@ return (
             </button>
             {editingEmployee && (
               <button type="button" className="btn btn-secondary" 
-              onClick={onCancel}>
+              onClick={() => {resetForm();   
+                            onCancel();       
+                         }}>
                  Cancel
             </button>
             )}

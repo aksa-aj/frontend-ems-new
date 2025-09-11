@@ -48,7 +48,7 @@ export default function EmployeesPage() {
             <EmployeeForm onSubmit={handleSubmit}
             departments={departments}
             editingEmployee={editingEmployee}
-            onCancel={() => setEditingEmployee(null)}
+            onCancel={() => resetFor}
             />
         </div>
         <div className="col-md-7">
